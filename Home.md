@@ -25,7 +25,7 @@ Cores Disponibles/Avaliable Cores
 * Sega Master System [Info_ES](https://github.com/neptuno-fpga/Binaries/blob/main/Consoles/ZZ--Infoconsolas/SMS_ES.md) | [Info_EN](https://github.com/neptuno-fpga/Binaries/blob/main/Consoles/ZZ--Infoconsolas/SMS_EN.md) | [Ficheros/Files](https://github.com/neptuno-fpga/Binaries/tree/main/Consoles/Sega_Master_System)
 * VideoPac-G7000 [Info_ES](https://github.com/neptuno-fpga/Binaries/blob/main/Consoles/ZZ--Infoconsolas/VIDEOPACG7000_ES.md) | [Info_EN](https://github.com/neptuno-fpga/Binaries/blob/main/Consoles/ZZ--Infoconsolas/VIDEOPACG7000_EN.md) | [Ficheros/Files](https://github.com/neptuno-fpga/Binaries/tree/main/Consoles/Videopac-G7000)
 
-# Listado de Arcades
+# Arcades
 -------------------------------------------------------------
 Varios
 
